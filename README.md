@@ -1,4 +1,4 @@
-# autonomous-fire-fighting-robot-
+#🔥autonomous-fire-fighting-robot-
 An Arduino-based embedded robotics project designed to detect flames, navigate towards the fire source and activate an automatic water-spraying mechanism.
 
 📌 Overview
@@ -54,5 +54,5 @@ Flame detection → Direction identification → Motor movement → Water pump a
 [Watch Project Demo](demo/project-demo.mp4)
 
 
-●Domain: Embedded Systems | Robotics | Automation
+➡️Domain: Embedded Systems | Robotics | Automation
 Course: Robotics and Drones | 1st Year B.Tech ECE
