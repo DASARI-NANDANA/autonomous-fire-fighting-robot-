@@ -53,5 +53,6 @@ Flame detection → Direction identification → Motor movement → Water pump a
 
 [Watch Project Demo](demo/project-demo.mp4)
 
-Domain: Embedded Systems | Robotics | Automation
+
+●Domain: Embedded Systems | Robotics | Automation
 Course: Robotics and Drones | 1st Year B.Tech ECE
