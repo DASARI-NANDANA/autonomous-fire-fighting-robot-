@@ -45,6 +45,13 @@ Flame detection → Direction identification → Motor movement → Water pump a
 - Intended for educational demonstrations, not real firefighting.
 
 ---
+## 📸 Project Images
+
+![Autonomous Fire Fighting Robot](images/IMG-20251130-WA0020.jpeg)
+
+## 🎥 Project Demonstration
+
+[Watch Project Demo](demo/project-demo.mp4)
 
 Domain: Embedded Systems | Robotics | Automation
 Course: Robotics and Drones | 1st Year B.Tech ECE
