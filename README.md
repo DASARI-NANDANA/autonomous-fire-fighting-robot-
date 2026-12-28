@@ -28,15 +28,6 @@ Developed during my 1st year of B.Tech ECE as part of the Robotics and Drones co
 
 Flame detection → Direction identification → Motor movement → Water pump activation → Servo-controlled spraying.
 
-📂 Repository Structure
-
-├── README.md
-├── code/
-│   └── FireFightingRobot.ino
-├── images/
-│   └── robot-setup.jpg
-└── demo/
-    └── project-demo.mp4
 
 ⚠️ Limitations
 
